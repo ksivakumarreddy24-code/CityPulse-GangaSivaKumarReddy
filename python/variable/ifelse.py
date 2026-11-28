@@ -1,15 +1,19 @@
+# Eligibility for Pancard
 age = int(input("Enter your age:"))
 if age >= 18:
     print("Eligible to Pan Card.")
 else:
     print("Not eligible to Pan Card.")
 
+
+# temperature
 temperature = int(input("Enter the temperature"))
 if temperature >25:
     print("Hot")
 else:
     print("Normal")
 
+# Eligibility for Exam
 attendance = float(input("Enter your Attendance"))
 if attendance >= 90:
     print("eligible for exam")
