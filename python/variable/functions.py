@@ -7,7 +7,7 @@ def add(x,y):
 name = input("Enter your name: ")
 attendance = int(input("Enter your attendance: "))
 
-def eligibility_of_exam(name, attendance):
+def eligibility_of_exam(attendance):
     if attendance >= 75:
         return True
     elif attendance >= 65:
@@ -15,7 +15,7 @@ def eligibility_of_exam(name, attendance):
     else:
         return "Try next time"
 
-result = eligibility_of_exam(name, attendance)
+result = eligibility_of_exam(attendance)
 print(result)
 
 
