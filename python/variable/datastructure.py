@@ -8,7 +8,9 @@ formula = ("a**2 + b**2 + 2ab")
 print(formula)
 
 # sets
-mail = {"pavan@gmail.com,aditya@gmail.com,soham@gmail.com,chaiyhanya@gmail.com"}
+mail = {"pavan@gmail.com,"
+        "aditya@gmail.com,soham@gmail.com,"
+        "chaiyhanya@gmail.com"}
 print(mail)
 
 # dictionary
